@@ -1,0 +1,4 @@
+interface:
+  display_name: "IoT Firmware Evidence-Led Analysis"
+  short_description: "Narrow blind firmware evidence to one root cause"
+  default_prompt: "Use $iot-firmware-defensive-analysis to automatically analyze this authorized local IoT firmware without prior vulnerability answers, complete the strongest evidence chains with isolated offline robustness testing when needed, and report one sanitized highest-confidence defensive finding. Keep raw disassembly, fuzz cases, request formats and trigger details in local artifacts only; include concise evidence summaries and concrete remaining limitations."
